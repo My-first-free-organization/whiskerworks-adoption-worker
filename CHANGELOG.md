@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 193
-- adoption-worker: maintenance and dependency updates (2026-12-19 08:24)
+## Sprint 194
+- adoption-worker: maintenance and dependency updates (2026-12-21 07:54)
